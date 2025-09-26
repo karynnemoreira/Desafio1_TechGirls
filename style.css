@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Indie Flower", cursive;
+}
+
+header,
+footer,
+.flower-card {
+  background: linear-gradient(90deg, #ffdde1, #e692a0);
+}
+
+header {
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.flower-card {
+  width: 28%;
+  height: 70vh;
+  margin: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.flower-card h2 {
+  font-size: 2rem;
+  color: #e91e63;
+}
+
+.flower-card img {
+  width: 70%;
+  height: 40vh;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.flower-card p {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.curiosities {
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.curiosities h2 {
+  color: #e91e63;
+  font-size: 2rem;
+}
+
+.curiosities ul {
+  list-style: none;
+  padding: 0;
+}
+
+.curiosities li {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer p {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
